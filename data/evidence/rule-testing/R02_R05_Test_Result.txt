@@ -1,0 +1,28 @@
+
+RULE ID: R-02
+RULE NAME: Unusual Lambda Invocation Spike
+TEST TYPE: Simulated Logic Test
+
+INPUT:
+Function: SecurityMonitoringLambda
+Invocations: 150
+Threshold: 100
+
+EXPECTED RESULT: MEDIUM severity alert.
+ACTUAL RESULT: MEDIUM severity alert generated.
+STATUS: PASS
+
+-----------------------------------
+
+RULE ID: R-05
+RULE NAME: Repeated Lambda Errors
+TEST TYPE: Simulated Logic Test
+
+INPUT:
+Function: SecurityMonitoringLambda
+Errors: 8
+Threshold: 5
+
+EXPECTED RESULT: HIGH severity alert.
+ACTUAL RESULT: HIGH severity alert generated.
+STATUS: PASS

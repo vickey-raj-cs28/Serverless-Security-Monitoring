@@ -1,3 +1,4 @@
+
 def classify_severity(event):
     """Classify security event severity."""
 
@@ -9,8 +10,12 @@ def classify_severity(event):
         "putrolepolicy",
         "deleterolepolicy",
         "createaccesskey",
+        "putbucketpolicy",
+        "deletebucketpolicy",
         "authorizesecuritygroupingress",
-        "revoke securitygroupingress"
+        "revokesecuritygroupingress",
+        "stoplogging",
+        "deletetrail"
     }
 
     if event_name in high_risk_events:
@@ -22,7 +27,7 @@ def classify_severity(event):
         return "HIGH"
 
     if any(word in event_name for word in [
-        "delete", "policy", "stoplogging", "updatetrail"
+        "delete", "policy", "updatetrail"
     ]):
         return "MEDIUM"
 

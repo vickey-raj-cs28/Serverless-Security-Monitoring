@@ -1,0 +1,19 @@
+RULE ID: R-03
+RULE NAME: Unexpected Privilege or Configuration Change
+TEST TYPE: Live CloudTrail Detection
+
+EVENT: PutBucketPolicy
+SOURCE: s3.amazonaws.com
+SEVERITY: HIGH
+STATUS: PASS
+
+-----------------------------------
+
+RULE ID: R-04
+RULE NAME: Monitoring Control Change
+TEST TYPE: Live CloudTrail Detection
+
+EVENT: PutEventSelectors
+SOURCE: cloudtrail.amazonaws.com
+SEVERITY: HIGH
+STATUS: PASS

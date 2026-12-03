@@ -42,4 +42,35 @@
         "Event Time": "2026-12-01 10:55:00",
         "Source": "iam.amazonaws.com"
     }
+    
+    ,
+    {
+    "Event ID": "EVT007",
+    "Event Name": "ConsoleLoginFailed",
+    "Username": "admin",
+    "Event Time": "2026-12-01 10:31:00",
+    "Source": "signin.amazonaws.com"
+    },
+    {
+    "Event ID": "EVT008",
+    "Event Name": "ConsoleLoginFailed",
+    "Username": "admin",
+    "Event Time": "2026-12-01 10:32:00",
+    "Source": "signin.amazonaws.com"
+    },
+    {
+    "Event ID": "EVT009",
+    "Event Name": "ConsoleLoginFailed",
+    "Username": "admin",
+    "Event Time": "2026-12-01 10:33:00",
+    "Source": "signin.amazonaws.com"
+    },
+    {
+    "Event ID": "EVT010",
+    "Event Name": "ConsoleLoginFailed",
+    "Username": "admin",
+    "Event Time": "2026-12-01 10:34:00",
+    "Source": "signin.amazonaws.com"
+    }
+
 ]

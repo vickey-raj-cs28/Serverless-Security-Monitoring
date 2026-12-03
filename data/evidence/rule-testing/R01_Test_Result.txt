@@ -1,0 +1,11 @@
+
+RULE ID: R-01
+RULE NAME: Repeated Access Failures
+TEST TYPE: Unit / Logic Test
+INPUT: 5 failed login events for admin within 5 minutes.
+EXPECTED RESULT: HIGH severity alert.
+ACTUAL RESULT: HIGH severity alert generated.
+STATUS: PASS
+
+Output:
+5 access failures occurred within 10 minutes.
