@@ -1,0 +1,45 @@
+
+[
+    {
+        "Event ID": "EVT001",
+        "Event Name": "ConsoleLoginFailed",
+        "Username": "admin",
+        "Event Time": "2026-12-01 10:30:00",
+        "Source": "signin.amazonaws.com"
+    },
+    {
+        "Event ID": "EVT002",
+        "Event Name": "ConsoleLogin",
+        "Username": "user1",
+        "Event Time": "2026-12-01 10:35:00",
+        "Source": "signin.amazonaws.com"
+    },
+    {
+        "Event ID": "EVT003",
+        "Event Name": "DeleteBucket",
+        "Username": "admin",
+        "Event Time": "2026-12-01 10:40:00",
+        "Source": "s3.amazonaws.com"
+    },
+    {
+        "Event ID": "EVT004",
+        "Event Name": "UnauthorizedAccess",
+        "Username": "guest",
+        "Event Time": "2026-12-01 10:45:00",
+        "Source": "iam.amazonaws.com"
+    },
+    {
+        "Event ID": "EVT005",
+        "Event Name": "CreateFunction",
+        "Username": "developer",
+        "Event Time": "2026-12-01 10:50:00",
+        "Source": "lambda.amazonaws.com"
+    },
+    {
+        "Event ID": "EVT006",
+        "Event Name": "AttachRolePolicy",
+        "Username": "admin",
+        "Event Time": "2026-12-01 10:55:00",
+        "Source": "iam.amazonaws.com"
+    }
+]

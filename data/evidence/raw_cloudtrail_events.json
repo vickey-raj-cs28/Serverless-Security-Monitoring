@@ -1,0 +1,72 @@
+[
+    {
+        "Event ID": "86c37527-746c-337a-9e99-e2a081d2319b",
+        "Event Name": "AssumeRole",
+        "Username": "Unknown",
+        "Event Time": "2026-12-03 10:54:54+05:30",
+        "Source": "sts.amazonaws.com"
+    },
+    {
+        "Event ID": "0e1d6a03-89ef-440a-98bc-61e15a966d07",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:50+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    },
+    {
+        "Event ID": "6ccc1816-ba06-4af6-9281-0c2faff3391d",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:49+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    },
+    {
+        "Event ID": "a23c69ee-8b88-4b1f-b0b4-4fcf0602dcba",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:49+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    },
+    {
+        "Event ID": "4c33f750-90e2-395f-b5be-92e7e48babb8",
+        "Event Name": "AssumeRole",
+        "Username": "Unknown",
+        "Event Time": "2026-12-03 10:54:48+05:30",
+        "Source": "sts.amazonaws.com"
+    },
+    {
+        "Event ID": "53caedc9-59b3-3bc4-abb2-3d5764c2d166",
+        "Event Name": "AssumeRole",
+        "Username": "Unknown",
+        "Event Time": "2026-12-03 10:54:48+05:30",
+        "Source": "sts.amazonaws.com"
+    },
+    {
+        "Event ID": "c0d11726-42c9-35c7-a05f-40ae94d2490a",
+        "Event Name": "AssumeRole",
+        "Username": "Unknown",
+        "Event Time": "2026-12-03 10:54:48+05:30",
+        "Source": "sts.amazonaws.com"
+    },
+    {
+        "Event ID": "5040f465-0866-49e0-944a-95cddc22e87e",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:47+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    },
+    {
+        "Event ID": "00d5d5cb-727a-4fac-a148-aaa3abf17ff3",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:46+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    },
+    {
+        "Event ID": "90312862-ab1c-49ce-b7d4-644bb9a4e514",
+        "Event Name": "LookupEvents",
+        "Username": "security-monitor-reader",
+        "Event Time": "2026-12-03 10:54:44+05:30",
+        "Source": "cloudtrail.amazonaws.com"
+    }
+]
